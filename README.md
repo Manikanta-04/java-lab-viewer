@@ -356,7 +356,6 @@ Push to GitHub → Vercel auto-deploys on every commit. ✅
 | Week 11 | Spring Boot — REST API |
 | Week 12 | Spring Boot — Full Stack Mini Project |
 
-> 📌 *(Update topics above to match your actual weekly experiments)*
 
 ---
 
